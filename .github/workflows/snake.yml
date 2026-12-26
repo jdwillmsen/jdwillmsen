@@ -18,7 +18,7 @@ jobs:
   generate:
     # Not latest: 26.04 ships an npm that rejects the lockfile of the activity
     # graph renderer pinned below, so its install fails.
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     timeout-minutes: 10
 
     steps:
