@@ -112,12 +112,12 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-rouge-gamma.vercel.app/api?username=jdwillmsen&show_icons=true&theme=onedark&hide_border=true&include_all_commits=true&count_private=true">
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-rouge-gamma.vercel.app/api?username=jdwillmsen&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=jdwillmsen&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+    <img height="180em" src="https://github-readme-stats-rouge-gamma.vercel.app/api?username=jdwillmsen&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-rouge-gamma.vercel.app/api/top-langs/?username=jdwillmsen&layout=compact&theme=onedark&hide_border=true&langs_count=10">
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-rouge-gamma.vercel.app/api/top-langs/?username=jdwillmsen&layout=compact&theme=default&hide_border=true&langs_count=10">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jdwillmsen&layout=compact&theme=default&hide_border=true&langs_count=10" alt="Top Languages"/>
+    <img height="180em" src="https://github-readme-stats-rouge-gamma.vercel.app/api/top-langs/?username=jdwillmsen&layout=compact&theme=default&hide_border=true&langs_count=10" alt="Top Languages"/>
   </picture>
 </p>
 
@@ -170,7 +170,7 @@
   <a href="https://medium.com/@jdwillmsen" target="_blank">
     <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
   </a>
-  <a href="https://www.youtube.com/c/@jakewillmsen" target="_blank">
+  <a href="https://www.youtube.com/@jakewillmsen" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
   </a>
   <a href="mailto:jdwillmsen@gmail.com">
